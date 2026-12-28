@@ -1,17 +1,17 @@
 {
   "title": "《教會新報啓》（林樂知，牛津大學博德利圖書館 Sinica 1230） / Jiao hui xin bao qi — Prospectus for the Church News",
-  "release": "https://github.com/poplolioi11/bodleian-sinica1230-jiao-hui-xin-bao-qi/releases/tag/v0.1.0",
-  "version": "0.1.0",
+  "release": "https://github.com/poplolioi11/bodleian-sinica1230-jiao-hui-xin-bao-qi/releases/tag/v0.2.0",
+  "version": "0.2.0",
   "source": "https://digital.bodleian.ox.ac.uk/objects/cf793c7f-5b06-4652-a492-29960a371b36/",
   "manifest": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/cf793c7f-5b06-4652-a492-29960a371b36.json",
-  "state": "AI 初錄，尚未逐幅覆核。",
+  "state": "兩份獨立 AI 讀稿已逐幅回圖覆核，附校記。",
   "pages": [
     {
       "id": "p001",
       "canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/2176f245-1f91-4cac-b707-64eea0877115.json",
       "image": "https://iiif.bodleian.ox.ac.uk/iiif/image/2176f245-1f91-4cac-b707-64eea0877115/full/2400,/0/default.jpg",
       "sha256": "d5166a79fc8244add5faeca6d1cff5c65550d1df6e71b930806ff46a239d4def",
-      "note": "黃褐色外封，右側紅綠線裝訂。左上貼籤有「CENTENNIAL EXHIBITION.」「China Protestant Mission.」「No 544」，下方另有鉛筆書架號 Sinica 1230 等，未見中文封題。圖下攝影用比例尺、色卡不錄。",
+      "note": "外封可讀「CENTENNIAL EXHIBITION.」「China Protestant Mission.」「No 544」。鉛筆館記不盡錄。",
       "units": []
     },
     {
@@ -19,7 +19,7 @@
       "canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/e6243159-a65c-4261-be6f-e711a9a57b57.json",
       "image": "https://iiif.bodleian.ox.ac.uk/iiif/image/e6243159-a65c-4261-be6f-e711a9a57b57/full/2400,/0/default.jpg",
       "sha256": "9e99d9d6bd2a2f55018fdc2209c51348aebd459504be4f2ddfbb715d3a95793d",
-      "note": "右為前封裏，無正文。左面雙邊框，正文九直欄，無句讀。左緣版心「教會新報啓」、斜紋魚尾及「一」。下框中間偏左有淡圓印。",
+      "note": "右為封裏，左為首面。版心「教會新報啓」「一」。第六欄「臟」依可見部件轉寫。第九欄「杈」右旁交叉，點畫未明。下文「曾」與本幅數個「會」字起筆有別。",
       "units": [
         {
           "id": "p002-u01",
@@ -55,9 +55,7 @@
           "id": "p002-u06",
           "layer": "body",
           "text": "筋絡血脉五臟等物比之如有一處傷殘",
-          "uncertain": [
-            "臟"
-          ]
+          "uncertain": []
         },
         {
           "id": "p002-u07",
@@ -76,8 +74,7 @@
           "layer": "body",
           "text": "樹從根生發出枝杈葉果耶穌曾云我是",
           "uncertain": [
-            "杈",
-            "曾"
+            "杈"
           ]
         }
       ]
@@ -87,7 +84,7 @@
       "canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/8620992f-699f-4209-a4b2-802715d6aa0f.json",
       "image": "https://iiif.bodleian.ox.ac.uk/iiif/image/8620992f-699f-4209-a4b2-802715d6aa0f/full/2400,/0/default.jpg",
       "sha256": "b5b311ecb512c35835ab3d1fc5b895fa32f87a9364cefa056d152b4a9d3ec686",
-      "note": "左右兩面各九直欄，無句讀。外緣各見斜紋魚尾，左緣版心「教會新報啓」「二」。右面上方紙邊略折。",
+      "note": "右、左各九欄，版心「二」。右面多處「菓」上方見艸，與首面「葉果」之「果」有別。",
       "units": [
         {
           "id": "p003-u01",
@@ -204,7 +201,7 @@
       "canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/6f54b1b2-1710-4b9f-93d0-a445790c7834.json",
       "image": "https://iiif.bodleian.ox.ac.uk/iiif/image/6f54b1b2-1710-4b9f-93d0-a445790c7834/full/2400,/0/default.jpg",
       "sha256": "689ad57e6b30b096042e88e4764d853942f4ff834fcb72e704fe919fece5c424",
-      "note": "左右兩面各九直欄，無句讀。外緣各見斜紋魚尾，左緣版心「教會新報啓」「三」。右面第五欄「必」字左下有斑痕。",
+      "note": "版心「三」。右面第五欄末字上部似血。左面第六欄「彚」上方有斜框及中橫，字形對應仍可討論。",
       "units": [
         {
           "id": "p004-u01",
@@ -233,8 +230,9 @@
         {
           "id": "p004-u05",
           "layer": "body",
-          "text": "此新報見其眞據必肯相信進教如大眾",
-          "uncertain": []
+          "text": "此新報見其眞據必肯相信進教如大衆",
+          "uncertain": [],
+          "note": "末字上部見撇及橫框，錄作衆。"
         },
         {
           "id": "p004-u06",
@@ -323,7 +321,7 @@
       "canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/e970f1e3-c289-4a62-82d0-18b8aca2ee2c.json",
       "image": "https://iiif.bodleian.ox.ac.uk/iiif/image/e970f1e3-c289-4a62-82d0-18b8aca2ee2c/full/2400,/0/default.jpg",
       "sha256": "7f25461968930b2bd68d4f9630cc8b21558f29035bebb2399937be375d19f58f",
-      "note": "左右兩面各九直欄，無句讀。右面第六欄「垂諸遠久不朽也」下留白，第七欄自「請各教友」另起。外緣各見斜紋魚尾，左緣版心「教會新報啓」「四」。",
+      "note": "版心「四」。右面第六欄止於「也」，下空。左面兩處「凑」左旁各見兩筆。末「分」接下幅「收」。",
       "units": [
         {
           "id": "p005-u01",
@@ -418,8 +416,9 @@
         {
           "id": "p005-u16",
           "layer": "body",
-          "text": "友湊齊十人欲買一年之新報可先寄洋",
-          "uncertain": []
+          "text": "友凑齊十人欲買一年之新報可先寄洋",
+          "uncertain": [],
+          "note": "左旁兩筆，保留凑。"
         },
         {
           "id": "p005-u17",
@@ -430,8 +429,9 @@
         {
           "id": "p005-u18",
           "layer": "body",
-          "text": "送一張以酬湊聚之勞而可代爲分送分",
-          "uncertain": []
+          "text": "送一張以酬凑聚之勞而可代爲分送分",
+          "uncertain": [],
+          "note": "左旁兩筆，保留凑。"
         }
       ]
     },
@@ -440,7 +440,7 @@
       "canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/4a3acff5-ddbf-4268-b92d-8c38ad7a1146.json",
       "image": "https://iiif.bodleian.ox.ac.uk/iiif/image/4a3acff5-ddbf-4268-b92d-8c38ad7a1146/full/2400,/0/default.jpg",
       "sha256": "82d50f153680e14868bbf30ea9ae6bc37b701703387c3e761ada7325bd0a3525",
-      "note": "右面九直欄，右緣斜紋魚尾，末欄「林樂知啓」接上文同欄排印。左為後封裏，斜向摺痕，無字。",
+      "note": "右面末欄「上海同茂洋行轉交林某可也林樂知啓」連排，未另分署名欄。左為封裏，無正文。",
       "units": [
         {
           "id": "p006-u01",
@@ -503,7 +503,7 @@
       "canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/669f2087-8050-4691-8b67-6599032d8419.json",
       "image": "https://iiif.bodleian.ox.ac.uk/iiif/image/669f2087-8050-4691-8b67-6599032d8419/full/2400,/0/default.jpg",
       "sha256": "f0526f2355b4bb3597ee1ef53a03a8a53da315816fc9d3ea1cefadf784ce3434",
-      "note": "黃褐色後封，左側紅綠線裝訂，紙面見斜摺痕，左下角磨損。未見可辨題字或正文。圖下攝影用比例尺、色卡不錄。",
+      "note": "後封無正文，紙面有斜摺痕。封面、封底下方拍攝用色卡與比例尺均不錄。",
       "units": []
     }
   ]

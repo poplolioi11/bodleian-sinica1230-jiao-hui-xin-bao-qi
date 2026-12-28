@@ -3,9 +3,11 @@
   "units": 72,
   "reading_frames": 5,
   "pdf_pages": 6,
-  "uncertainty_rows": 4,
+  "uncertainty_rows": 2,
   "gap_marks": 0,
   "layers": {
     "body": 72
-  }
+  },
+  "reviewed": 7,
+  "changed_spans": 3
 }

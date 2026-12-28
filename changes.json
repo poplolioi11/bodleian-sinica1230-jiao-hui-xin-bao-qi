@@ -1,0 +1,118 @@
+{
+  "note": "每幅列出回圖說明及變動段。範圍是從零起算的單元序號，含起點、不含終點。不含單純疑讀標記差異。",
+  "frames": [
+    {
+      "frame": "p001",
+      "source": "https://iiif.bodleian.ox.ac.uk/iiif/image/2176f245-1f91-4cac-b707-64eea0877115/full/2400,/0/default.jpg",
+      "decision": "外封可讀「CENTENNIAL EXHIBITION.」「China Protestant Mission.」「No 544」。鉛筆館記不盡錄。",
+      "changes": []
+    },
+    {
+      "frame": "p002",
+      "source": "https://iiif.bodleian.ox.ac.uk/iiif/image/e6243159-a65c-4261-be6f-e711a9a57b57/full/2400,/0/default.jpg",
+      "decision": "右為封裏，左為首面。版心「教會新報啓」「一」。第六欄「臟」依可見部件轉寫。第九欄「杈」右旁交叉，點畫未明。下文「曾」與本幅數個「會」字起筆有別。",
+      "changes": []
+    },
+    {
+      "frame": "p003",
+      "source": "https://iiif.bodleian.ox.ac.uk/iiif/image/8620992f-699f-4209-a4b2-802715d6aa0f/full/2400,/0/default.jpg",
+      "decision": "右、左各九欄，版心「二」。右面多處「菓」上方見艸，與首面「葉果」之「果」有別。",
+      "changes": []
+    },
+    {
+      "frame": "p004",
+      "source": "https://iiif.bodleian.ox.ac.uk/iiif/image/6f54b1b2-1710-4b9f-93d0-a445790c7834/full/2400,/0/default.jpg",
+      "decision": "版心「三」。右面第五欄末字上部似血。左面第六欄「彚」上方有斜框及中橫，字形對應仍可討論。",
+      "changes": [
+        {
+          "change": "replace",
+          "originalRange": [
+            4,
+            5
+          ],
+          "reviewRange": [
+            4,
+            5
+          ],
+          "before": [
+            [
+              "body",
+              "此新報見其眞據必肯相信進教如大眾"
+            ]
+          ],
+          "after": [
+            [
+              "body",
+              "此新報見其眞據必肯相信進教如大衆"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "frame": "p005",
+      "source": "https://iiif.bodleian.ox.ac.uk/iiif/image/e970f1e3-c289-4a62-82d0-18b8aca2ee2c/full/2400,/0/default.jpg",
+      "decision": "版心「四」。右面第六欄止於「也」，下空。左面兩處「凑」左旁各見兩筆。末「分」接下幅「收」。",
+      "changes": [
+        {
+          "change": "replace",
+          "originalRange": [
+            15,
+            16
+          ],
+          "reviewRange": [
+            15,
+            16
+          ],
+          "before": [
+            [
+              "body",
+              "友湊齊十人欲買一年之新報可先寄洋"
+            ]
+          ],
+          "after": [
+            [
+              "body",
+              "友凑齊十人欲買一年之新報可先寄洋"
+            ]
+          ]
+        },
+        {
+          "change": "replace",
+          "originalRange": [
+            17,
+            18
+          ],
+          "reviewRange": [
+            17,
+            18
+          ],
+          "before": [
+            [
+              "body",
+              "送一張以酬湊聚之勞而可代爲分送分"
+            ]
+          ],
+          "after": [
+            [
+              "body",
+              "送一張以酬凑聚之勞而可代爲分送分"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "frame": "p006",
+      "source": "https://iiif.bodleian.ox.ac.uk/iiif/image/4a3acff5-ddbf-4268-b92d-8c38ad7a1146/full/2400,/0/default.jpg",
+      "decision": "右面末欄「上海同茂洋行轉交林某可也林樂知啓」連排，未另分署名欄。左為封裏，無正文。",
+      "changes": []
+    },
+    {
+      "frame": "p007",
+      "source": "https://iiif.bodleian.ox.ac.uk/iiif/image/669f2087-8050-4691-8b67-6599032d8419/full/2400,/0/default.jpg",
+      "decision": "後封無正文，紙面有斜摺痕。封面、封底下方拍攝用色卡與比例尺均不錄。",
+      "changes": []
+    }
+  ]
+}
