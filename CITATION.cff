@@ -1,0 +1,50 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "title": "《教會新報啓》（林樂知，牛津大學博德利圖書館 Sinica 1230） / Jiao hui xin bao qi — Prospectus for the Church News",
+  "url": "https://github.com/poplolioi11/bodleian-sinica1230-jiao-hui-xin-bao-qi/releases/tag/v0.1.0",
+  "version": "0.1.0",
+  "date-released": "2026-12-28",
+  "keywords": [
+    "中國近代史",
+    "Modern Chinese history",
+    "新聞史",
+    "History of journalism",
+    "報刊史",
+    "Periodical studies",
+    "傳教史",
+    "History of missions",
+    "基督教史",
+    "History of Christianity",
+    "中文報刊",
+    "Chinese-language press",
+    "出版史",
+    "History of publishing",
+    "印刷史",
+    "History of printing",
+    "書籍史",
+    "Book history",
+    "上海",
+    "Shanghai",
+    "晚清",
+    "Late Qing",
+    "林樂知",
+    "Young John Allen",
+    "教會新報",
+    "Church News",
+    "數位人文",
+    "Digital humanities",
+    "文言文",
+    "Classical Chinese"
+  ],
+  "repository-code": "https://github.com/poplolioi11/bodleian-sinica1230-jiao-hui-xin-bao-qi",
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,510 @@
+{
+  "title": "《教會新報啓》（林樂知，牛津大學博德利圖書館 Sinica 1230） / Jiao hui xin bao qi — Prospectus for the Church News",
+  "release": "https://github.com/poplolioi11/bodleian-sinica1230-jiao-hui-xin-bao-qi/releases/tag/v0.1.0",
+  "version": "0.1.0",
+  "source": "https://digital.bodleian.ox.ac.uk/objects/cf793c7f-5b06-4652-a492-29960a371b36/",
+  "manifest": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/cf793c7f-5b06-4652-a492-29960a371b36.json",
+  "state": "AI 初錄，尚未逐幅覆核。",
+  "pages": [
+    {
+      "id": "p001",
+      "canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/2176f245-1f91-4cac-b707-64eea0877115.json",
+      "image": "https://iiif.bodleian.ox.ac.uk/iiif/image/2176f245-1f91-4cac-b707-64eea0877115/full/2400,/0/default.jpg",
+      "sha256": "d5166a79fc8244add5faeca6d1cff5c65550d1df6e71b930806ff46a239d4def",
+      "note": "黃褐色外封，右側紅綠線裝訂。左上貼籤有「CENTENNIAL EXHIBITION.」「China Protestant Mission.」「No 544」，下方另有鉛筆書架號 Sinica 1230 等，未見中文封題。圖下攝影用比例尺、色卡不錄。",
+      "units": []
+    },
+    {
+      "id": "p002",
+      "canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/e6243159-a65c-4261-be6f-e711a9a57b57.json",
+      "image": "https://iiif.bodleian.ox.ac.uk/iiif/image/e6243159-a65c-4261-be6f-e711a9a57b57/full/2400,/0/default.jpg",
+      "sha256": "9e99d9d6bd2a2f55018fdc2209c51348aebd459504be4f2ddfbb715d3a95793d",
+      "note": "右為前封裏，無正文。左面雙邊框，正文九直欄，無句讀。左緣版心「教會新報啓」、斜紋魚尾及「一」。下框中間偏左有淡圓印。",
+      "units": [
+        {
+          "id": "p002-u01",
+          "layer": "body",
+          "text": "新聞一事外國通行有年如士農工商四",
+          "uncertain": []
+        },
+        {
+          "id": "p002-u02",
+          "layer": "body",
+          "text": "等之人皆有新報卽博學之輩亦於新報",
+          "uncertain": []
+        },
+        {
+          "id": "p002-u03",
+          "layer": "body",
+          "text": "講究無窮學問教會亦有新報常將各會",
+          "uncertain": []
+        },
+        {
+          "id": "p002-u04",
+          "layer": "body",
+          "text": "之事論及或以聖書中教會爲一身一體",
+          "uncertain": []
+        },
+        {
+          "id": "p002-u05",
+          "layer": "body",
+          "text": "言之耶穌是我等之首我們是四肢百體",
+          "uncertain": []
+        },
+        {
+          "id": "p002-u06",
+          "layer": "body",
+          "text": "筋絡血脉五臟等物比之如有一處傷殘",
+          "uncertain": [
+            "臟"
+          ]
+        },
+        {
+          "id": "p002-u07",
+          "layer": "body",
+          "text": "自必周身不快如有一處舒暢自必周身",
+          "uncertain": []
+        },
+        {
+          "id": "p002-u08",
+          "layer": "body",
+          "text": "爲樂豈有同體者不知快樂哉又如一樹",
+          "uncertain": []
+        },
+        {
+          "id": "p002-u09",
+          "layer": "body",
+          "text": "樹從根生發出枝杈葉果耶穌曾云我是",
+          "uncertain": [
+            "杈",
+            "曾"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p003",
+      "canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/8620992f-699f-4209-a4b2-802715d6aa0f.json",
+      "image": "https://iiif.bodleian.ox.ac.uk/iiif/image/8620992f-699f-4209-a4b2-802715d6aa0f/full/2400,/0/default.jpg",
+      "sha256": "b5b311ecb512c35835ab3d1fc5b895fa32f87a9364cefa056d152b4a9d3ec686",
+      "note": "左右兩面各九直欄，無句讀。外緣各見斜紋魚尾，左緣版心「教會新報啓」「二」。右面上方紙邊略折。",
+      "units": [
+        {
+          "id": "p003-u01",
+          "layer": "body",
+          "text": "眞葡萄樹卽此之喻也好樹結出菓子是",
+          "uncertain": []
+        },
+        {
+          "id": "p003-u02",
+          "layer": "body",
+          "text": "好的壞樹結不出好菓來譬如諸口岸並",
+          "uncertain": []
+        },
+        {
+          "id": "p003-u03",
+          "layer": "body",
+          "text": "十八省地雖則同是一根但一處亦算另",
+          "uncertain": []
+        },
+        {
+          "id": "p003-u04",
+          "layer": "body",
+          "text": "是一樹故要修好必結好菓况自興傳中",
+          "uncertain": []
+        },
+        {
+          "id": "p003-u05",
+          "layer": "body",
+          "text": "國教會相信得救者十八省不知凡幾而",
+          "uncertain": []
+        },
+        {
+          "id": "p003-u06",
+          "layer": "body",
+          "text": "在中國之傳教外國牧師先生久有十八",
+          "uncertain": []
+        },
+        {
+          "id": "p003-u07",
+          "layer": "body",
+          "text": "省之外國字新聞紙月月流通年年不斷",
+          "uncertain": []
+        },
+        {
+          "id": "p003-u08",
+          "layer": "body",
+          "text": "多得備益何獨中國牧師講書先生未得",
+          "uncertain": []
+        },
+        {
+          "id": "p003-u09",
+          "layer": "body",
+          "text": "舉行此事兹特欲創其事俾中國十八省",
+          "uncertain": []
+        },
+        {
+          "id": "p003-u10",
+          "layer": "body",
+          "text": "教會中人同氣連枝共相親愛每禮拜發",
+          "uncertain": []
+        },
+        {
+          "id": "p003-u11",
+          "layer": "body",
+          "text": "給新聞一次使共見共知雖隔萬里之遠",
+          "uncertain": []
+        },
+        {
+          "id": "p003-u12",
+          "layer": "body",
+          "text": "如在咫尺之間亦可傳到外國有中國人",
+          "uncertain": []
+        },
+        {
+          "id": "p003-u13",
+          "layer": "body",
+          "text": "之處而於新聞中所上之事除教會中之",
+          "uncertain": []
+        },
+        {
+          "id": "p003-u14",
+          "layer": "body",
+          "text": "事外亦可論及各學如論教會之事教中",
+          "uncertain": []
+        },
+        {
+          "id": "p003-u15",
+          "layer": "body",
+          "text": "人教外人如有知其聖書不知其深意亦",
+          "uncertain": []
+        },
+        {
+          "id": "p003-u16",
+          "layer": "body",
+          "text": "可寫信在新報中問及或有教中人皆可",
+          "uncertain": []
+        },
+        {
+          "id": "p003-u17",
+          "layer": "body",
+          "text": "以亦於新報答之如爾行爲善若不傳揚",
+          "uncertain": []
+        },
+        {
+          "id": "p003-u18",
+          "layer": "body",
+          "text": "人何得知爾善能以效法或一處衰敗恐",
+          "uncertain": []
+        }
+      ]
+    },
+    {
+      "id": "p004",
+      "canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/6f54b1b2-1710-4b9f-93d0-a445790c7834.json",
+      "image": "https://iiif.bodleian.ox.ac.uk/iiif/image/6f54b1b2-1710-4b9f-93d0-a445790c7834/full/2400,/0/default.jpg",
+      "sha256": "689ad57e6b30b096042e88e4764d853942f4ff834fcb72e704fe919fece5c424",
+      "note": "左右兩面各九直欄，無句讀。外緣各見斜紋魚尾，左緣版心「教會新報啓」「三」。右面第五欄「必」字左下有斑痕。",
+      "units": [
+        {
+          "id": "p004-u01",
+          "layer": "body",
+          "text": "有毛病必得效其興旺之處善法而傳可",
+          "uncertain": []
+        },
+        {
+          "id": "p004-u02",
+          "layer": "body",
+          "text": "改衰敗之病聖書云光不能藏於斗底光",
+          "uncertain": []
+        },
+        {
+          "id": "p004-u03",
+          "layer": "body",
+          "text": "須發亮若發亮光不由新報中發出還有",
+          "uncertain": []
+        },
+        {
+          "id": "p004-u04",
+          "layer": "body",
+          "text": "何物可以遠近發亮矣况外教人亦可看",
+          "uncertain": []
+        },
+        {
+          "id": "p004-u05",
+          "layer": "body",
+          "text": "此新報見其眞據必肯相信進教如大眾",
+          "uncertain": []
+        },
+        {
+          "id": "p004-u06",
+          "layer": "body",
+          "text": "同發熱心行此新報不獨教會易於興旺",
+          "uncertain": []
+        },
+        {
+          "id": "p004-u07",
+          "layer": "body",
+          "text": "而益處言之不盡也其新聞紙所刻照官",
+          "uncertain": []
+        },
+        {
+          "id": "p004-u08",
+          "layer": "body",
+          "text": "板書式大小每次計四張印八面約大小",
+          "uncertain": []
+        },
+        {
+          "id": "p004-u09",
+          "layer": "body",
+          "text": "字六七千字做成一書在內刻一聖經中",
+          "uncertain": []
+        },
+        {
+          "id": "p004-u10",
+          "layer": "body",
+          "text": "畫圖俾愚者易於見識此新聞每禮拜發",
+          "uncertain": []
+        },
+        {
+          "id": "p004-u11",
+          "layer": "body",
+          "text": "一次起頭之日惟望在中國七月爲始期",
+          "uncertain": []
+        },
+        {
+          "id": "p004-u12",
+          "layer": "body",
+          "text": "尙未定其司新聞事者係林先生願作如",
+          "uncertain": []
+        },
+        {
+          "id": "p004-u13",
+          "layer": "body",
+          "text": "十八省並內地州縣有信息有論及教會",
+          "uncertain": []
+        },
+        {
+          "id": "p004-u14",
+          "layer": "body",
+          "text": "中事者有論及各種之事者皆須備信送",
+          "uncertain": []
+        },
+        {
+          "id": "p004-u15",
+          "layer": "body",
+          "text": "交上海花旗國林先生處收下彚集分印",
+          "uncertain": [
+            "彚"
+          ]
+        },
+        {
+          "id": "p004-u16",
+          "layer": "body",
+          "text": "倘新報有餘地亦可錄出外國教會中事",
+          "uncertain": []
+        },
+        {
+          "id": "p004-u17",
+          "layer": "body",
+          "text": "仍可講論各種學問卽生意買賣諸色正",
+          "uncertain": []
+        },
+        {
+          "id": "p004-u18",
+          "layer": "body",
+          "text": "經事情皆可上得每年約五十本價只取",
+          "uncertain": []
+        }
+      ]
+    },
+    {
+      "id": "p005",
+      "canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/e970f1e3-c289-4a62-82d0-18b8aca2ee2c.json",
+      "image": "https://iiif.bodleian.ox.ac.uk/iiif/image/e970f1e3-c289-4a62-82d0-18b8aca2ee2c/full/2400,/0/default.jpg",
+      "sha256": "7f25461968930b2bd68d4f9630cc8b21558f29035bebb2399937be375d19f58f",
+      "note": "左右兩面各九直欄，無句讀。右面第六欄「垂諸遠久不朽也」下留白，第七欄自「請各教友」另起。外緣各見斜紋魚尾，左緣版心「教會新報啓」「四」。",
+      "units": [
+        {
+          "id": "p005-u01",
+          "layer": "body",
+          "text": "其一元但此價不過敷其刻印擺字紙張",
+          "uncertain": []
+        },
+        {
+          "id": "p005-u02",
+          "layer": "body",
+          "text": "之本並寄各處脚力非係欲創新報者靠",
+          "uncertain": []
+        },
+        {
+          "id": "p005-u03",
+          "layer": "body",
+          "text": "此營生惟願教會中體面光明所以勸其",
+          "uncertain": []
+        },
+        {
+          "id": "p005-u04",
+          "layer": "body",
+          "text": "諸教會中國牧師講書先生男女教友共",
+          "uncertain": []
+        },
+        {
+          "id": "p005-u05",
+          "layer": "body",
+          "text": "相踴躍成此美舉新報與教會一般堅固",
+          "uncertain": []
+        },
+        {
+          "id": "p005-u06",
+          "layer": "body",
+          "text": "垂諸遠久不朽也",
+          "uncertain": []
+        },
+        {
+          "id": "p005-u07",
+          "layer": "body",
+          "text": "請各教友有上新聞之事寫信約在一千",
+          "uncertain": []
+        },
+        {
+          "id": "p005-u08",
+          "layer": "body",
+          "text": "字上下於本月內送至我處越早越好如",
+          "uncertain": []
+        },
+        {
+          "id": "p005-u09",
+          "layer": "body",
+          "text": "敷出一新聞亦可早爲起始並望中國各",
+          "uncertain": []
+        },
+        {
+          "id": "p005-u10",
+          "layer": "body",
+          "text": "口各省各處教會中人如有信息亦望頭",
+          "uncertain": []
+        },
+        {
+          "id": "p005-u11",
+          "layer": "body",
+          "text": "一次由外國牧師加外國信封寄到上海",
+          "uncertain": []
+        },
+        {
+          "id": "p005-u12",
+          "layer": "body",
+          "text": "花旗國林先生處如相識者亦可自寄以",
+          "uncertain": []
+        },
+        {
+          "id": "p005-u13",
+          "layer": "body",
+          "text": "便按其次序刊印現在業已寫外國字上",
+          "uncertain": []
+        },
+        {
+          "id": "p005-u14",
+          "layer": "body",
+          "text": "於福州所出教會外國字新聞紙上周知",
+          "uncertain": []
+        },
+        {
+          "id": "p005-u15",
+          "layer": "body",
+          "text": "外國在各處傳教牧師知道如有各處教",
+          "uncertain": []
+        },
+        {
+          "id": "p005-u16",
+          "layer": "body",
+          "text": "友湊齊十人欲買一年之新報可先寄洋",
+          "uncertain": []
+        },
+        {
+          "id": "p005-u17",
+          "layer": "body",
+          "text": "十元並開十一人名前來因十張新報可",
+          "uncertain": []
+        },
+        {
+          "id": "p005-u18",
+          "layer": "body",
+          "text": "送一張以酬湊聚之勞而可代爲分送分",
+          "uncertain": []
+        }
+      ]
+    },
+    {
+      "id": "p006",
+      "canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/4a3acff5-ddbf-4268-b92d-8c38ad7a1146.json",
+      "image": "https://iiif.bodleian.ox.ac.uk/iiif/image/4a3acff5-ddbf-4268-b92d-8c38ad7a1146/full/2400,/0/default.jpg",
+      "sha256": "82d50f153680e14868bbf30ea9ae6bc37b701703387c3e761ada7325bd0a3525",
+      "note": "右面九直欄，右緣斜紋魚尾，末欄「林樂知啓」接上文同欄排印。左為後封裏，斜向摺痕，無字。",
+      "units": [
+        {
+          "id": "p006-u01",
+          "layer": "body",
+          "text": "收之煩絮也所買新報者不論各處皆於",
+          "uncertain": []
+        },
+        {
+          "id": "p006-u02",
+          "layer": "body",
+          "text": "依次新報中將人名錄出零買者仍係一",
+          "uncertain": []
+        },
+        {
+          "id": "p006-u03",
+          "layer": "body",
+          "text": "元一年查各處牧師講書先生中國人有",
+          "uncertain": []
+        },
+        {
+          "id": "p006-u04",
+          "layer": "body",
+          "text": "二百數十多人外國人有一百二三十人",
+          "uncertain": []
+        },
+        {
+          "id": "p006-u05",
+          "layer": "body",
+          "text": "共有四百人再加教中同志並有力欲看",
+          "uncertain": []
+        },
+        {
+          "id": "p006-u06",
+          "layer": "body",
+          "text": "新報之各處教友不只二三百人故想此",
+          "uncertain": []
+        },
+        {
+          "id": "p006-u07",
+          "layer": "body",
+          "text": "事可以敷其工價新報得能常久不至廢",
+          "uncertain": []
+        },
+        {
+          "id": "p006-u08",
+          "layer": "body",
+          "text": "也惟望遠近一心切切如有中國信可寄",
+          "uncertain": []
+        },
+        {
+          "id": "p006-u09",
+          "layer": "body",
+          "text": "上海同茂洋行轉交林某可也林樂知啓",
+          "uncertain": []
+        }
+      ]
+    },
+    {
+      "id": "p007",
+      "canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/669f2087-8050-4691-8b67-6599032d8419.json",
+      "image": "https://iiif.bodleian.ox.ac.uk/iiif/image/669f2087-8050-4691-8b67-6599032d8419/full/2400,/0/default.jpg",
+      "sha256": "f0526f2355b4bb3597ee1ef53a03a8a53da315816fc9d3ea1cefadf784ce3434",
+      "note": "黃褐色後封，左側紅綠線裝訂，紙面見斜摺痕，左下角磨損。未見可辨題字或正文。圖下攝影用比例尺、色卡不錄。",
+      "units": []
+    }
+  ]
+}
